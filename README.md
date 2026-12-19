@@ -1,7 +1,7 @@
 # 通用中文姓名识别（ViT + Transformer）
 
 > 公开镜像说明：CASIA-HWDB1.1 训练数据约 7.9 GB，未上传到 GitHub；课程报告文件不在公开仓库中。
-> 本仓库包含源码、实验结果图、Demo 示例；较大的模型权重和 Demo 视频放在 Releases 中。
+> 本仓库包含源码、实验结果图和 Demo 示例；最终 ViT 与一个中间 checkpoint 放在 Releases 中。
 
 项目代码位于 [`task3_signature_transformer/`](task3_signature_transformer/)。
 
@@ -17,14 +17,14 @@
 ![训练过程](task3_signature_transformer/results/training_epochs.png)
 ![训练集/测试集](task3_signature_transformer/results/final_train_test_accuracy.png)
 
-## 模型与 Demo 视频
+## 模型
 
-模型权重和演示视频体积较大，放在 [Releases](https://github.com/LEEx221/task3/releases) 中：
+以下文件放在 [Releases](https://github.com/LEEx221/task3/releases/tag/v1.0) 中：
 
 - `run_casia_vit_best.pt` → `task3_signature_transformer/outputs/run_casia_vit/best.pt`
 - `run_casia_vit_kd_best.pt` → `task3_signature_transformer/outputs/run_casia_vit_kd/best.pt`
-- `run_casia_char_best.pt` → `task3_signature_transformer/outputs/run_casia_char/best.pt`
-- `demo_video.mp4` → 演示视频
+
+教师模型和演示视频保留在本地完整项目，未上传。
 
 ## 快速开始
 
