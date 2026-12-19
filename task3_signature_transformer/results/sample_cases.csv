@@ -1,0 +1,3 @@
+﻿sample,auto_chars,raw_top1,prior_result,correct,note
+李天顺,3,李灭顺,李天顺,yes,"prior w=1.0 changes 灭 -> 天; top-5 keeps 天"
+王昌龄,2 -> 3,王昌龄,王昌龄,yes,"automatic k+1 check corrects estimated 2 to 3"

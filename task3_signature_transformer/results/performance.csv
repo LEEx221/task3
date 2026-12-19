@@ -1,0 +1,4 @@
+﻿dataset,model,role,top1,top5,params,note
+CASIA-HWDB1.1 train,ViT,"student / final (train reference)",0.9451,0.9947,5721771,"448,959 training images; evaluated with final model"
+CASIA-HWDB1.1 test,ViT,"student / final",0.9070,0.9829,5721771,"60 unseen writers, 223,991 characters; CE + KD + full augmentation"
+CASIA-HWDB1.1 test,ResNet18,"teacher (training only)",0.9490,0.9899,,"teacher used for KD; not loaded at inference"

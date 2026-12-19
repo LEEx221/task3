@@ -1,0 +1,15 @@
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24
+Pillow>=10.0
+opencv-python>=4.8
+tqdm>=4.66
+
+# only used by scripts/build_char_freq.py (offline)
+wordfreq>=3.0
+
+# results figures
+matplotlib>=3.7
+
+# Demo
+gradio>=4.44
